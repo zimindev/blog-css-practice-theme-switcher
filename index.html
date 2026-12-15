@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Practice: A Theme Switcher with light-dark() | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/css-practice-theme-switcher-with-light-dark/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <fieldset class="themes">
+    <legend>Theme</legend>
+    <label><input type="radio" name="theme" value="system" checked> System</label>
+    <label><input type="radio" name="theme" value="light"> Light</label>
+    <label><input type="radio" name="theme" value="dark"> Dark</label>
+  </fieldset>
+
+  <article class="panel">
+    <h2>Hello!</h2>
+    <p>The colours come from one function.</p>
+    <button type="button">Button</button>
+  </article>
+  <script src="script.js"></script>
+</body>
+</html>

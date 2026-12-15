@@ -1,0 +1,33 @@
+.themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 24px;
+  padding: 12px;
+  border: 1px solid var(--main);
+  border-radius: 14px;
+}
+
+.themes label {
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.themes label:has(:checked) { color: light-dark(#fff, #0d1117); background: var(--main); }
+.themes input { accent-color: currentColor; }
+
+.panel {
+  padding: 24px;
+  background: var(--panel);
+  border-radius: 16px;
+}
+
+.panel button {
+  padding: 10px 20px;
+  font: inherit;
+  color: light-dark(#fff, #0d1117);
+  background: var(--main);
+  border: 0;
+  border-radius: 10px;
+}
